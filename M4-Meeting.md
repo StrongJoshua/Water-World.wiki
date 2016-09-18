@@ -10,5 +10,5 @@
   * Create the Readme file for repo (Kevin)
 * Login Screen (Beau)
 * Authentication (Beau)
-* Canceling login (TBD)
-* Logout (TBD)
+* Cancelling login (Beau)
+* Logout (Jan)
