@@ -10,7 +10,7 @@ To Do:
 
 Use Cases
 * Submit water availability report
-* View available water sources
+* View available water sources (Beau)
 * Report water purity levels
 * View historical reports
 * View trends of water purity
