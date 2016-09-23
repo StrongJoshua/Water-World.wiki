@@ -17,5 +17,5 @@ Use Cases
 * Delete individual reports
 * Delete any accounts
 * Ban a user from submitting reports
-* Unblock a locked account
+* [Unblock a locked account] (Rishi_Use_Case) (Rishi)
 * View security log
