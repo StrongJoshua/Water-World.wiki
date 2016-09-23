@@ -32,7 +32,6 @@ Extensions:
 * Allows user to request permission
 * System returns to main screen
 
-
 4. Not all necessary fields are filled
 
 * Display warning message indicating what fields still need to be filled
