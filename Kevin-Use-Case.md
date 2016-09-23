@@ -1,5 +1,4 @@
-### Use Case #3
-Report water purity levels
+### Use Case #3: Report water purity levels
 
 ### Primary Actor
 * Worker
@@ -30,6 +29,7 @@ At Step 1: User does not have permission to edit/create a water purity report
 2. System returns to main screen
 
 At Step 3: Not all necessary fields are filled
+
 1. Display "Not all required fields have been filled"
 
 2. System returns to Water Purity Report screen with information from before still filled
