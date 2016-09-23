@@ -27,3 +27,6 @@ At Step 2: Administrator cannot find user
 * Display message indicating user cannot be found
 
 * Ask if administrator would like to create a new account or cancel
+
+At Step 2: Administrator cannot load user info (corrupt)
+* Display message indicating that data is inaccessible and possibly corrupt
