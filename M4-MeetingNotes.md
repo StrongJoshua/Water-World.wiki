@@ -11,7 +11,7 @@ To Do:
 Use Cases
 * [Submit water availability report](Guillaume_Use_Case) (Guillaume)
 * [View available water sources](Beau_Use_Case) (Beau)
-* [Kevin Use Case](Kevin_Use_Case) (Kevin)
+* [Report water purity levels](Kevin_Use_Case) (Kevin)
 * View historical reports
 * View trends of water purity
 * Delete individual reports
