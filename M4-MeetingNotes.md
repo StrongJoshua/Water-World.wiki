@@ -9,7 +9,7 @@ To Do:
 * Make sure all M4 requirements are fulfilled
 
 Use Cases
-* Submit water availability report
+* Submit water availability report (Guillaume)
 * View available water sources (Beau)
 * Report water purity levels (Kevin)
 * View historical reports
