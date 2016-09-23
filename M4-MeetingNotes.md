@@ -14,8 +14,8 @@ Use Cases
 * [Report water purity levels](Kevin_Use_Case) (Kevin)
 * View historical reports
 * View trends of water purity
-* Delete individual reports
-* Delete any accounts
-* Ban a user from submitting reports
-* [Unblock a locked account] (Rishi_Use_Case) (Rishi)
+* Delete reports
+* Delete accounts
+* Ban user
+* [Unblock account] (Rishi_Use_Case) (Rishi)
 * View security log
