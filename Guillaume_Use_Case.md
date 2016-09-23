@@ -1,7 +1,11 @@
 Use Case: Submit water report
+
 Primary Actor: Authorized user (certified water reporter who has access to application)
+
 Stakeholders: Water scarcity supervisors, people who use water sources, wildlife conservationists
+
 Prereqs: User must be successfully logged on, user must have status that enables report creation
+
 Postreqs: New water report is saved, historical log is updated, map is updated with latest information
 
 Sunny Day (Main Success Scenario):
