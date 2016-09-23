@@ -18,4 +18,4 @@ Use Cases
 * Delete accounts
 * Ban user
 * [Unblock account] (Rishi_Use_Case) (Rishi)
-* View security log
+* [View security log] (Jan_Use_Case) (Jan)
