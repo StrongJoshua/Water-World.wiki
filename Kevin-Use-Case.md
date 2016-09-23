@@ -5,6 +5,9 @@
 * Manager
 
 ### Stakeholders
+* Water scarcity supervisors
+* People who use water sources
+* Wildlife conservationists
 
 ### Preconditions
 * User is a Worker/Manager
