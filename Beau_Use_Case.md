@@ -3,6 +3,7 @@
 
 * Prereqs: User is logged in
 * Postreqs: Available water sources loaded and displayed to user
+
 ## Main success scenario:
 
 1) User selects "Display water sources" control
