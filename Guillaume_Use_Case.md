@@ -26,13 +26,13 @@ Sunny Day (Main Success Scenario):
 
 Extensions:
 
-at step 1) User does not have permission to create a new report
+At Step 1: User does not have permission to create a new report
 
 * Display message
 * Allows user to request permission
 * System returns to main screen
 
-at step 4) Not all necessary fields are filled
+At Step 4: Not all necessary fields are filled
 
 * Display warning message indicating what fields still need to be filled
 * Keep current information and let user continue to edit report
