@@ -3,13 +3,13 @@
 
 * Prereqs: User is logged in
 * Postreqs: Available water sources loaded and displayed to user
-* Main success scenario:
+## Main success scenario:
 
 1) User selects "Display water sources" control
 
 2) System displays Google map with water source pins overlay
 
-* Extensions:
+## Extensions:
 
 2a) Retrieving water sources or map fails (Network Exception)
 
