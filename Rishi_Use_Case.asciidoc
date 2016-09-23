@@ -24,6 +24,6 @@ Extensions:
 
 At Step 2: Administrator cannot find user
 
-*Display message indicating user cannot be found
+* Display message indicating user cannot be found
 
-*Ask if administrator would like to create a new account or cancel
+* Ask if administrator would like to create a new account or cancel
