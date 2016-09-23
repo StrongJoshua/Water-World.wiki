@@ -9,7 +9,7 @@ To Do:
 * Make sure all M4 requirements are fulfilled
 
 Use Cases
-* Submit water availability report (Guillaume)
+* [Submit water availability report](Guillaume_Use_Case) (Guillaume)
 * [View available water sources](Beau_Use_Case) (Beau)
 * [Kevin Use Case](Kevin_Use_Case) (Kevin)
 * View historical reports
