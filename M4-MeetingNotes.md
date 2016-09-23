@@ -11,7 +11,7 @@ To Do:
 Use Cases
 * Submit water availability report
 * View available water sources (Beau)
-* Report water purity levels
+* Report water purity levels (Kevin)
 * View historical reports
 * View trends of water purity
 * Delete individual reports
