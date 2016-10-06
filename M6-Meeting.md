@@ -4,4 +4,5 @@
 * View all reports
 * Architecture diagram
 * Decide database implementation  
+* Security measures
 * UI Flow Diagram
